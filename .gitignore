@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.env/
+
+# macOS
+.DS_Store
+
+# API keys / secrets
+.env
+config.json
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
